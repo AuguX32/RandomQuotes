@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route('/', methods=['GET', 'POST'])
 def index():
-    quotes = None
+    quotes = "Appuyez sur le bouton pour générer une citation"
     if request.method == "POST" : 
         quotes = random.choice(quotes_list)
     return render_template('index.html', quotes=quotes)
